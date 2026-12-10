@@ -1,0 +1,24 @@
+     student_id  weekly_study_hours monthly_tech_spending_usd      gpa       
+ Length   :100   Min.   : 8.90      Min.   :  2.58            Min.   :2.360  
+ N.unique :100   1st Qu.:19.10      1st Qu.: 40.95            1st Qu.:3.015  
+ N.blank  :  0   Median :21.40      Median : 69.51            Median :3.240  
+ Min.nchar:  8   Mean   :21.52      Mean   : 75.07            Mean   :3.272  
+ Max.nchar:  8   3rd Qu.:24.20      3rd Qu.: 97.69            3rd Qu.:3.550  
+                 Max.   :31.30      Max.   :226.27            Max.   :4.000  
+                 NAs    :1          NAs    :1                 NAs    :1      
+ online_courses_completed monthly_coffee_spending_usd  preferred_track     primary_os 
+ Min.   :0.00             Min.   :20.02               Length   :100    Length   :100  
+ 1st Qu.:2.00             1st Qu.:36.56               N.unique :  4    N.unique :  3  
+ Median :3.00             Median :45.27               N.blank  :  0    N.blank  :  0  
+ Mean   :2.89             Mean   :44.93               Min.nchar:  7    Min.nchar:  5  
+ 3rd Qu.:4.00             3rd Qu.:52.45               Max.nchar: 20    Max.nchar:  7  
+ Max.   :9.00             Max.   :76.59                                NAs      :  1  
+                                                                                      
+ internship_completed r_proficiency_level employment_status
+ Length   :100        Length   :100       Length   :100    
+ N.unique :  2        N.unique :  3       N.unique :  3    
+ N.blank  :  0        N.blank  :  0       N.blank  :  0    
+ Min.nchar:  2        Min.nchar:  8       Min.nchar: 15    
+ Max.nchar:  3        Max.nchar: 12       Max.nchar: 18    
+ NAs      :  1                                             
+                                                           
